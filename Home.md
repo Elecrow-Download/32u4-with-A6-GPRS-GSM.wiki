@@ -3,44 +3,80 @@ The 32U4 with A6 GPRS/GSM Board is based on mega32U4 and A6 GSM/GPRS module.It c
 ![1](https://www.elecrow.com/wiki/images/thumb/5/5b/32u4_with_A6001.jpg/400px-32u4_with_A6001.jpg)
 
 Feayures:
+
 32U4+A6
+
 Work voltage: 5V
+
 Operating temperature -30 ℃ to + 80 ℃;
+
 Three kinds of interface
+
 3.7V Battery power supply
+
 Low standby current
+
 Standby average current 3ma less;
+
 Support the GSM / GPRS Quad-band, including 850,900,1800,1900MHZ;
+
 Support China Mobile and China Unicom's 2G GSM network worldwide;
+
 GPRS Class 10;
+
 Sensitivity <-105;
+
 Support voice calls;
+
 Support SMS text messaging;
+
 Support GPRS data traffic, the maximum data rate, download 85.6Kbps, upload 42.8Kbps;
+
 Supports standard GSM07.07,07.05 AT commands and extended commands Ai-Thinker;
+
 Supports two serial ports, a serial port to download an AT command port;
+
 AT command supports the standard AT and TCP / IP command interface;
+
 Support digital audio and analog audio support for HR, FR, EFR, AMR speech coding;
+
 Support ROHS, FCC, CE, CTA certification;
 
 Specifications:
+
 Quad-band: 850/900/1800/1900 MHz
+
 GPRS multi-slot: 12, 1 to 12 may be configured
+
 GPRS mobile station: Class B
+
 Compatible with GSM Phase 2/2 +: Class 4 (2W @ 850/900 MHz) Class 1 (1W @ 1800 / 1900MHz)
+
 Current consumption: 1.3mA @ DRX = 5; 1.2mA @ DRX = 9
+
 AT command control: Standard GSM07.07,07.05 AT commands and extended commands Ai-Thinker
+
 SIM Application Toolkit
+
 GPRS Class 10: Up 85.6 kbps (upstream) & 42.8Kbps (downlink)
+
 PBCCH support
+
 Coding scheme: CS 1, 2, 3, 4
+
 Support CSD: Up 14.4 kbps
+
 Support USSD
+
 Stack: PPP / TCP / UDP / HTTP / FTP / SMTP / MUX
 
 Cautions:
+
 Make sure your SIM card is unlocked.
-The product is provided as is without an insulating enclosure .Please observe ESD orecautions specially in dry (low humidity) weather.
+
+The product is provided as is without an insulating enclosure .Please observe ESD orecautions specially in dry (low 
+humidity) weather.
+
 It just supports baud rate 115200bps.
 
 Interface Function
@@ -48,17 +84,21 @@ Interface Function
 ![2](https://www.elecrow.com/wiki/images/thumb/e/eb/32u4_with_A6002.jpg/600px-32u4_with_A6002.jpg)
 
 Usage
+
 Connect the Antenna
+
 1.A miniature coaxial RF connector is present on the 32u4 with A6 GPRS/GSM to connect with a GSM Antenna. The connector present on the 32u4 with A6 GPRS/GSM is called a U.FL connecto.The GSM Antenna supplied with the GPRS Shield has an SMA connector (and not an RP-SMA connector) on it.The connection topology is shown in the diagram below:
 
 ![3](https://www.elecrow.com/wiki/images/thumb/1/13/32u4_with_A6003.jpg/500px-32u4_with_A6003.jpg)
 
 Insert an Micro SIM card to SIM Card Holder
+
 2.Pin Holder for SIM Cards. Both 1.8 volts and 3.0 volts SIM Cards are supported by A6 GPRS/GSM Module, the SIM card voltage type is automatically detected.
 
 ![4](https://www.elecrow.com/wiki/images/thumb/e/ea/32u4_with_A6004.jpg/500px-32u4_with_A6004.jpg)
 
 Download Code
+
 Connect the USB cable to the 32u4 with A6 GPRS/GSM board ,then dowmload the code as below:
 
 #include<stdio.h>
